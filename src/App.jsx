@@ -39,94 +39,49 @@ function App() {
                   className="counter"
                   onClick={() => setCount((count) => count + 1)}
                 >
-                  Mulai Sekarang  {count}
+                  Pelajari Lebih Lanjut 
                 </button>
               </div>
             </section>
 
             <div className="ticks"></div>
 
-            <section id="next-steps">
-              <div id="docs">
-                <svg className="icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#documentation-icon"></use>
-                </svg>
-                <h2>Documentation</h2>
-                <p>Your questions, answered</p>
-                <ul>
-                  <li>
-                    <a href="https://vite.dev/" target="_blank">
-                      <img className="logo" src={viteLogo} alt="" />
-                      Explore Vite
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://react.dev/" target="_blank">
-                      <img className="button-icon" src={reactLogo} alt="" />
-                      Learn more
-                    </a>
-                  </li>
-                </ul>
-              </div>
-              <div id="social">
-                <svg className="icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#social-icon"></use>
-                </svg>
-                <h2>Connect with us</h2>
-                <p>Join the Vite community</p>
-                <ul>
-                  <li>
-                    <a href="https://github.com/vitejs/vite" target="_blank">
-                      <svg
-                        className="button-icon"
-                        role="presentation"
-                        aria-hidden="true"
-                      >
-                        <use href="/icons.svg#github-icon"></use>
-                      </svg>
-                      GitHub
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://chat.vite.dev/" target="_blank">
-                      <svg
-                        className="button-icon"
-                        role="presentation"
-                        aria-hidden="true"
-                      >
-                        <use href="/icons.svg#discord-icon"></use>
-                      </svg>
-                      Discord
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://x.com/vite_js" target="_blank">
-                      <svg
-                        className="button-icon"
-                        role="presentation"
-                        aria-hidden="true"
-                      >
-                        <use href="/icons.svg#x-icon"></use>
-                      </svg>
-                        X.com
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                      <svg
-                        className="button-icon"
-                        role="presentation"
-                        aria-hidden="true"
-                      >
-                        <use href="/icons.svg#bluesky-icon"></use>
-                      </svg>
-                      Bluesky
-                    </a>
-                  </li>
-                </ul>
-              </div>
+            {/* <!-- Features Section --> */}
+            <section class="features" id="features">
+                <h2 class="section-title">Fitur Unggulan</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Cepat & Handal</h3>
+                        <p>Performa maksimal dengan kecepatan loading yang sangat cepat dan uptime 99.9%.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Aman & Terpercaya</h3>
+                        <p>Enkripsi tingkat enterprise dan compliance dengan standar keamanan internasional.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Analytics Mendalam</h3>
+                        <p>Dashboard komprehensif dengan insights real-time untuk pengambilan keputusan yang lebih baik.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Mudah Digunakan</h3>
+                        <p>Interface intuitif yang tidak memerlukan pelatihan khusus untuk memulai.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Integrasi Sempurna</h3>
+                        <p>Terhubung dengan tools favorit Anda melalui API dan integrasi yang fleksibel.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Dukungan 24/7</h3>
+                        <p>Tim support responsif kami siap membantu Anda kapan saja.</p>
+                    </div>
+                </div>
             </section>
-
             <div className="ticks"></div>
             <section id="spacer"></section>
           </>
